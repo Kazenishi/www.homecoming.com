@@ -1,0 +1,816 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homecoming — Maisons à vendre et à louer en Haïti</title>
+  <meta name="description" content="Homecoming vous aide à acheter ou louer une maison en Haïti, à un prix juste. Biens vérifiés, visite guidée gratuite sur place ou en vidéo, accompagnement jusqu’à la remise des clés.">
+  <meta name="theme-color" content="#F4EEE4">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Homecoming — Bienvenue chez vous">
+  <meta property="og:description" content="Maisons à vendre et à louer en Haïti, à un prix juste. Réservez une visite guidée gratuite.">
+  <meta property="og:image" content="ressources/images/hero.jpg">
+  <meta property="og:locale" content="fr_FR">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E2A24'/%3E%3Cg fill='none' stroke='%23E0925A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 15 16 7l10 8'/%3E%3Cpath d='M9 13v12h14V13'/%3E%3Cpath d='M13.5 25v-4.5a2.5 2.5 0 0 1 5 0V25'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="preload" as="image" href="ressources/images/hero.jpg">
+  <link rel="stylesheet" href="ressources/css/style.css">
+</head>
+<body>
+
+<!-- Icônes, réutilisées partout avec <svg class="icone"><use href="#i-…"/></svg> -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-logo" viewBox="0 0 32 32"><path d="M4 15 16 5l12 10"/><path d="M7.5 12.5V27h17V12.5"/><path d="M12.5 27v-6a3.5 3.5 0 0 1 7 0v6"/></symbol>
+  <symbol id="i-lit" viewBox="0 0 24 24"><path d="M3 18v-6.5A1.5 1.5 0 0 1 4.5 10h15a1.5 1.5 0 0 1 1.5 1.5V18M3 14.5h18M3 18v2M21 18v2M6 10V7a1.5 1.5 0 0 1 1.5-1.5h9A1.5 1.5 0 0 1 18 7v3"/></symbol>
+  <symbol id="i-bain" viewBox="0 0 24 24"><path d="M3.5 12h17v2a5 5 0 0 1-5 5h-7a5 5 0 0 1-5-5v-2ZM6 12V5.5A1.5 1.5 0 0 1 7.5 4c.8 0 1.5.7 1.5 1.5M7.5 19l-1 2M16.5 19l1 2"/></symbol>
+  <symbol id="i-surface" viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></symbol>
+  <symbol id="i-lieu" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-fleche" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-diagonale" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5"/></symbol>
+  <symbol id="i-precedent" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-suivant" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-fermer" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-coche" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-message" viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.4 7.6L3.5 20.5l1.4-4.4A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5.5 4h3l1.5 4.5-2 1.5a11 11 0 0 0 6 6l1.5-2L20 15.5v3a1.5 1.5 0 0 1-1.5 1.5A15.5 15.5 0 0 1 4 5.5 1.5 1.5 0 0 1 5.5 4Z"/></symbol>
+  <symbol id="i-cle" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4"/><path d="M10.3 12.7 19.5 3.5M16 7l3 3M13.5 9.5l2 2"/></symbol>
+  <symbol id="i-maison" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5.5 9V20h13V9"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-etiquette" viewBox="0 0 24 24"><path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8.5 8.5-9 9-8.5-8.5Z"/><circle cx="8" cy="8" r="1.5"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2.5"/><path d="m16 10.5 5-3v9l-5-3"/></symbol>
+  <symbol id="i-document" viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8Z"/><path d="M14 3v5h5M8.5 13h7M8.5 17h4.5"/></symbol>
+  <symbol id="i-immeuble" viewBox="0 0 24 24"><path d="M4.5 21V4.5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1V21M14.5 9h4a1 1 0 0 1 1 1v11M3 21h18M8 7.5h3M8 11.5h3M8 15.5h3"/></symbol>
+  <symbol id="i-loupe" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.3-4.3"/></symbol>
+  <symbol id="i-bouclier" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-horloge" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.5 3.4 5.3 3.4 8.5s-1.1 6-3.4 8.5c-2.3-2.5-3.4-5.3-3.4-8.5s1.1-6 3.4-8.5Z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14.5 21v-7.5H17l.5-3h-3V8.8c0-.9.4-1.6 1.7-1.6h1.5V4.5c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v1.9H8.5v3H11V21"/></symbol>
+</svg>
+
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<!-- ======================================================================
+     EN-TÊTE
+     ====================================================================== -->
+<header class="entete" id="entete">
+  <div class="entete__barre conteneur">
+    <a class="logo" href="#accueil" aria-label="Homecoming, retour en haut de la page">
+      <svg class="logo__marque icone" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="logo__nom">Homecoming</span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <ul class="nav__liste">
+        <li><a class="nav__lien" href="#biens">Biens</a></li>
+        <li><a class="nav__lien" href="#services">Services</a></li>
+        <li><a class="nav__lien" href="#parcours">Parcours</a></li>
+        <li><a class="nav__lien" href="#temoignages">Témoignages</a></li>
+        <li><a class="nav__lien" href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <div class="entete__actions">
+      <a class="entete__tel" data-tel-principal href="#">
+        <svg class="icone" aria-hidden="true"><use href="#i-tel"/></svg>
+        <span data-tel-texte></span>
+      </a>
+      <button class="bouton bouton--terre bouton--petit entete__cta" type="button" data-visite>Réserver une visite</button>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="voile" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Menu mobile plein écran -->
+<div class="voile" id="voile" hidden>
+  <nav class="voile__nav" aria-label="Navigation mobile">
+    <ul>
+      <li><a href="#biens">Biens</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#maison-ideale">Maison idéale</a></li>
+      <li><a href="#temoignages">Témoignages</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+  <div class="voile__pied">
+    <button class="bouton bouton--terre" type="button" data-visite>Réserver une visite</button>
+    <p class="voile__contact" data-telephones-liste></p>
+  </div>
+</div>
+
+
+<main id="contenu" tabindex="-1">
+
+<!-- ======================================================================
+     1. ACCUEIL
+     ====================================================================== -->
+<section class="hero" id="accueil" aria-labelledby="hero-titre">
+  <div class="hero__cadre">
+    <img class="hero__photo" src="ressources/images/hero.jpg" alt="Maison aux arches blanches, éclairée au crépuscule autour de sa piscine" fetchpriority="high">
+    <div class="hero__voile" aria-hidden="true"></div>
+
+    <div class="hero__contenu">
+      <p class="surtitre surtitre--clair">Maisons à vendre et à louer · Haïti</p>
+      <h1 class="hero__titre" id="hero-titre" data-mots>Bienvenue <em>chez vous.</em></h1>
+      <p class="hero__texte">Acheter ou louer une maison à un prix juste, accompagné du premier appel jusqu’à la remise des clés. Que vous soyez à Delmas, à Miami ou à Montréal.</p>
+      <div class="hero__actions">
+        <a class="bouton bouton--terre" href="#biens">
+          Voir les biens
+          <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg>
+        </a>
+        <a class="bouton bouton--verre" href="#maison-ideale">Décrire ma maison idéale</a>
+      </div>
+    </div>
+
+    <!-- Rempli par le script à partir de CONFIG.vedette -->
+    <article class="vedette" id="vedette" aria-label="Maison à la une"></article>
+  </div>
+
+  <form class="recherche" id="recherche" role="search" aria-label="Rechercher une maison">
+    <fieldset class="bascule">
+      <legend class="sr-only">Votre projet</legend>
+      <label class="bascule__option"><input type="radio" name="recherche-transaction" value="vente" checked><span>Acheter</span></label>
+      <label class="bascule__option"><input type="radio" name="recherche-transaction" value="location"><span>Louer</span></label>
+    </fieldset>
+    <label class="recherche__champ">
+      <span class="recherche__libelle">Quartier</span>
+      <select id="recherche-quartier"></select>
+    </label>
+    <label class="recherche__champ">
+      <span class="recherche__libelle">Budget</span>
+      <select id="recherche-budget"></select>
+    </label>
+    <button class="bouton bouton--encre recherche__bouton" type="submit">
+      <svg class="icone" aria-hidden="true"><use href="#i-loupe"/></svg>
+      Rechercher
+    </button>
+  </form>
+</section>
+
+
+<!-- ======================================================================
+     2. CONFIANCE
+     ====================================================================== -->
+<section class="confiance" aria-label="Nos engagements">
+  <ul class="confiance__liste conteneur">
+    <li><svg class="icone" aria-hidden="true"><use href="#i-cle"/></svg>Visite guidée gratuite</li>
+    <li><svg class="icone" aria-hidden="true"><use href="#i-bouclier"/></svg>Titres de propriété vérifiés</li>
+    <li><svg class="icone" aria-hidden="true"><use href="#i-etiquette"/></svg>Aucun frais caché</li>
+    <li><svg class="icone" aria-hidden="true"><use href="#i-horloge"/></svg>Réponse sous 24 h</li>
+    <li><svg class="icone" aria-hidden="true"><use href="#i-globe"/></svg>Visite vidéo pour la diaspora</li>
+  </ul>
+</section>
+
+
+<!-- ======================================================================
+     3. NOTRE PROMESSE
+     ====================================================================== -->
+<section class="section promesse" id="agence" aria-labelledby="promesse-titre">
+  <div class="conteneur">
+    <p class="surtitre" id="promesse-titre">Notre promesse</p>
+    <p class="promesse__declaration" data-eclaire>Nous ne sommes pas la plus grande agence de Port-au-Prince. Nous sommes celle qui répond au téléphone, connaît votre rue et vous ouvre la porte.</p>
+
+    <div class="promesse__grille">
+      <figure class="promesse__photo" data-apparition>
+        <img src="ressources/images/promesse.jpg" alt="Salon lumineux, un chien endormi sur le tapis devant le canapé" loading="lazy">
+      </figure>
+      <div class="promesse__texte" data-apparition>
+        <p class="promesse__chapeau">Une maison, ce n’est pas seulement des murs et un prix. C’est l’endroit où l’on revient le soir, où grandissent les enfants, où l’on reçoit la famille au retour de l’étranger.</p>
+        <p>Chez Homecoming, nous visitons chaque bien avant de vous le proposer, nous vérifions ses papiers avec un notaire, et nous vous disons franchement ce que nous en pensons. Notre travail est terminé quand vous tenez les clés, et pas avant.</p>
+        <dl class="chiffres" id="chiffres"></dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     4. TYPES DE BIENS
+     ====================================================================== -->
+<section class="section types" id="types" aria-labelledby="types-titre">
+  <div class="conteneur">
+    <div class="section__tete">
+      <div>
+        <p class="surtitre">Par où commencer</p>
+        <h2 class="titre" id="types-titre" data-mots>Trouvez la maison <em>qui vous ressemble.</em></h2>
+      </div>
+      <p class="section__intro">Un premier achat, une location pour la famille, une villa pour les vacances au pays : choisissez votre point de départ.</p>
+    </div>
+
+    <ul class="types__grille">
+      <li data-apparition>
+        <button class="tuile" type="button" data-tuile data-transaction="vente" data-type="Maison">
+          <img src="ressources/images/type-vente.jpg" alt="" loading="lazy">
+          <span class="tuile__texte">
+            <span class="tuile__nom">Maisons à vendre</span>
+            <span class="tuile__compte" data-compte></span>
+          </span>
+          <span class="tuile__fleche" aria-hidden="true"><svg class="icone"><use href="#i-diagonale"/></svg></span>
+        </button>
+      </li>
+      <li data-apparition>
+        <button class="tuile" type="button" data-tuile data-transaction="location" data-type="">
+          <img src="ressources/images/type-location.jpg" alt="" loading="lazy">
+          <span class="tuile__texte">
+            <span class="tuile__nom">À louer</span>
+            <span class="tuile__compte" data-compte></span>
+          </span>
+          <span class="tuile__fleche" aria-hidden="true"><svg class="icone"><use href="#i-diagonale"/></svg></span>
+        </button>
+      </li>
+      <li data-apparition>
+        <button class="tuile" type="button" data-tuile data-transaction="" data-type="Appartement">
+          <img src="ressources/images/type-appartement.jpg" alt="" loading="lazy">
+          <span class="tuile__texte">
+            <span class="tuile__nom">Appartements</span>
+            <span class="tuile__compte" data-compte></span>
+          </span>
+          <span class="tuile__fleche" aria-hidden="true"><svg class="icone"><use href="#i-diagonale"/></svg></span>
+        </button>
+      </li>
+      <li data-apparition>
+        <button class="tuile" type="button" data-tuile data-transaction="" data-type="Villa">
+          <img src="ressources/images/type-villa.jpg" alt="" loading="lazy">
+          <span class="tuile__texte">
+            <span class="tuile__nom">Villas</span>
+            <span class="tuile__compte" data-compte></span>
+          </span>
+          <span class="tuile__fleche" aria-hidden="true"><svg class="icone"><use href="#i-diagonale"/></svg></span>
+        </button>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     5. BIENS
+     ====================================================================== -->
+<section class="section biens" id="biens" aria-labelledby="biens-titre">
+  <div class="conteneur">
+    <div class="section__tete">
+      <div>
+        <p class="surtitre">Nos biens</p>
+        <h2 class="titre" id="biens-titre" data-mots>Votre future maison est <em>peut-être ici.</em></h2>
+      </div>
+      <p class="section__intro">Chaque maison a été visitée par notre équipe, et ses papiers vérifiés, avant d’apparaître ici.</p>
+    </div>
+
+    <div class="filtres" role="group" aria-label="Filtrer les biens">
+      <fieldset class="puces filtres__transaction">
+        <legend class="sr-only">Vente ou location</legend>
+        <label class="puce"><input type="radio" name="filtre-transaction" value="" checked><span>Tous</span></label>
+        <label class="puce"><input type="radio" name="filtre-transaction" value="vente"><span>À vendre</span></label>
+        <label class="puce"><input type="radio" name="filtre-transaction" value="location"><span>À louer</span></label>
+      </fieldset>
+      <div class="filtres__selects">
+        <label class="selecteur">
+          <span class="sr-only">Type de bien</span>
+          <select id="filtre-type"></select>
+        </label>
+        <label class="selecteur">
+          <span class="sr-only">Quartier</span>
+          <select id="filtre-quartier"></select>
+        </label>
+        <label class="selecteur">
+          <span class="sr-only">Budget</span>
+          <select id="filtre-budget"></select>
+        </label>
+      </div>
+      <p class="filtres__compte" id="filtres-compte" aria-live="polite"></p>
+      <button class="lien-souligne filtres__effacer" id="filtres-effacer" type="button" hidden>Effacer les filtres</button>
+    </div>
+
+    <ul class="biens__grille" id="grille-biens"></ul>
+
+    <div class="biens__plus">
+      <button class="bouton bouton--contour" id="biens-plus" type="button" hidden></button>
+    </div>
+
+    <div class="biens__vide" id="biens-vide" hidden>
+      <p class="biens__vide-titre">Aucune maison ne correspond, <em>pour l’instant.</em></p>
+      <p>Toutes nos maisons ne sont pas en ligne. Décrivez-nous ce que vous cherchez : nous regardons aussi parmi celles qui arrivent.</p>
+      <a class="bouton bouton--terre" href="#maison-ideale">
+        Décrire ma maison idéale
+        <svg class="icone" aria-hidden="true"><use href="#i-fleche"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     6. SERVICES
+     ====================================================================== -->
+<section class="section services" id="services" aria-labelledby="services-titre">
+  <div class="conteneur">
+    <div class="section__tete">
+      <div>
+        <p class="surtitre surtitre--clair">Nos services</p>
+        <h2 class="titre" id="services-titre" data-mots>Ce que nous faisons <em>pour vous.</em></h2>
+      </div>
+      <p class="section__intro">Une seule équipe du début à la fin, et un seul numéro à appeler.</p>
+    </div>
+
+    <ul class="services__grille">
+      <li class="service" data-apparition>
+        <svg class="icone service__icone" aria-hidden="true"><use href="#i-maison"/></svg>
+        <h3 class="service__titre">Acheter une maison</h3>
+        <p>Nous cherchons avec vous, visitons à votre place si besoin, négocions le prix et suivons le dossier jusqu’à l’acte chez le notaire.</p>
+      </li>
+      <li class="service" data-apparition>
+        <svg class="icone service__icone" aria-hidden="true"><use href="#i-cle"/></svg>
+        <h3 class="service__titre">Louer une maison</h3>
+        <p>Des maisons et appartements vérifiés, à des loyers raisonnables. Nous relisons le bail avec vous et faisons l’état des lieux à l’entrée.</p>
+      </li>
+      <li class="service" data-apparition>
+        <svg class="icone service__icone" aria-hidden="true"><use href="#i-etiquette"/></svg>
+        <h3 class="service__titre">Vendre ou louer votre bien</h3>
+        <p>Estimation honnête, belles photos, visites filtrées. Nous ne vous présentons que des acheteurs ou locataires sérieux.</p>
+      </li>
+      <li class="service" data-apparition>
+        <svg class="icone service__icone" aria-hidden="true"><use href="#i-video"/></svg>
+        <h3 class="service__titre">Visite guidée, sur place ou en vidéo</h3>
+        <p>Un agent vous fait visiter la maison et le quartier. De l’étranger, il vous appelle en vidéo sur WhatsApp et ouvre chaque porte.</p>
+      </li>
+      <li class="service" data-apparition>
+        <svg class="icone service__icone" aria-hidden="true"><use href="#i-document"/></svg>
+        <h3 class="service__titre">Notaire et arpentage</h3>
+        <p>Titre de propriété, arpentage, absence de litige : nous faisons vérifier chaque papier avant que vous ne versiez un centime.</p>
+      </li>
+      <li class="service" data-apparition>
+        <svg class="icone service__icone" aria-hidden="true"><use href="#i-immeuble"/></svg>
+        <h3 class="service__titre">Gestion locative</h3>
+        <p>Vous vivez loin ? Nous trouvons le locataire, encaissons le loyer et nous occupons de l’entretien, avec un compte rendu chaque mois.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     7. PARCOURS
+     ====================================================================== -->
+<section class="section parcours" id="parcours" aria-labelledby="parcours-titre">
+  <div class="conteneur">
+    <div class="section__tete">
+      <div>
+        <p class="surtitre">Comment ça se passe</p>
+        <h2 class="titre" id="parcours-titre" data-mots>De la première visite <em>à la remise des clés.</em></h2>
+      </div>
+      <p class="section__intro">Quatre étapes, sans mauvaise surprise. Vous savez toujours où en est votre dossier.</p>
+    </div>
+
+    <ol class="parcours__liste">
+      <li class="etape" data-apparition>
+        <span class="etape__numero" aria-hidden="true">01</span>
+        <h3 class="etape__titre">Décrivez votre maison</h3>
+        <p>Quartier, budget, nombre de chambres, et tout ce qui compte pour vous. Cinq minutes suffisent.</p>
+        <a class="lien-souligne" href="#maison-ideale">Remplir le formulaire</a>
+      </li>
+      <li class="etape" data-apparition>
+        <span class="etape__numero" aria-hidden="true">02</span>
+        <h3 class="etape__titre">Nous sélectionnons</h3>
+        <p>Sous 48 h, vous recevez une courte liste de maisons qui vous correspondent vraiment, papiers vérifiés.</p>
+        <a class="lien-souligne" href="#biens">Voir les biens</a>
+      </li>
+      <li class="etape" data-apparition>
+        <span class="etape__numero" aria-hidden="true">03</span>
+        <h3 class="etape__titre">La visite guidée</h3>
+        <p>Sur place ou en vidéo, gratuitement. Prenez le temps : ouvrez les robinets, regardez la rue, posez toutes vos questions.</p>
+        <button class="lien-souligne" type="button" data-visite>Réserver une visite</button>
+      </li>
+      <li class="etape" data-apparition>
+        <span class="etape__numero" aria-hidden="true">04</span>
+        <h3 class="etape__titre">Les clés</h3>
+        <p>Nous négocions, préparons le contrat avec le notaire et vous accompagnons le jour de la remise des clés.</p>
+        <a class="lien-souligne" href="#faq">Questions fréquentes</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     8. CITATION
+     ====================================================================== -->
+<section class="citation" aria-label="Citation">
+  <img class="citation__photo" src="ressources/images/citation.jpg" alt="" loading="lazy" data-parallaxe>
+  <div class="citation__voile" aria-hidden="true"></div>
+  <blockquote class="citation__texte">
+    <p data-mots>Une maison, c’est l’endroit <em>où l’on revient.</em></p>
+  </blockquote>
+</section>
+
+
+<!-- ======================================================================
+     9. VOTRE MAISON IDÉALE
+     ====================================================================== -->
+<section class="section ideale" id="maison-ideale" aria-labelledby="ideale-titre">
+  <div class="conteneur ideale__grille">
+    <div class="ideale__intro">
+      <p class="surtitre">Votre maison idéale</p>
+      <h2 class="titre" id="ideale-titre" data-mots>Décrivez-nous la maison <em>de vos rêves.</em></h2>
+      <p class="ideale__texte">Pas besoin de tout savoir. Dites-nous ce qui compte pour vous : nous cherchons à votre place, y compris parmi les maisons qui ne sont pas encore en ligne.</p>
+      <ul class="rassurance">
+        <li><svg class="icone" aria-hidden="true"><use href="#i-coche"/></svg>Réponse sous 24 h</li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-coche"/></svg>Gratuit et sans engagement</li>
+        <li><svg class="icone" aria-hidden="true"><use href="#i-coche"/></svg>Vos informations restent entre nous</li>
+      </ul>
+    </div>
+
+    <form class="formulaire carte-lettre" id="form-ideale" novalidate data-apparition>
+      <fieldset class="champ" data-champ>
+        <legend class="champ__libelle">Votre projet</legend>
+        <div class="puces">
+          <label class="puce"><input type="radio" name="mi-projet" value="vente" checked><span>Acheter</span></label>
+          <label class="puce"><input type="radio" name="mi-projet" value="location"><span>Louer</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="champ" data-champ>
+        <legend class="champ__libelle">Type de maison</legend>
+        <div class="puces">
+          <label class="puce"><input type="radio" name="mi-type" value="Maison"><span>Maison</span></label>
+          <label class="puce"><input type="radio" name="mi-type" value="Appartement"><span>Appartement</span></label>
+          <label class="puce"><input type="radio" name="mi-type" value="Villa"><span>Villa</span></label>
+          <label class="puce"><input type="radio" name="mi-type" value="Peu importe" checked><span>Peu importe</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="champ" data-champ>
+        <legend class="champ__libelle">Quartiers souhaités <span class="champ__aide">plusieurs choix possibles</span></legend>
+        <div class="puces" id="mi-quartiers"></div>
+      </fieldset>
+
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="mi-budget">Budget</label>
+        <select id="mi-budget" required aria-describedby="mi-budget-erreur"></select>
+        <p class="champ__erreur" id="mi-budget-erreur"></p>
+      </div>
+
+      <div class="formulaire__ligne">
+        <fieldset class="champ" data-champ>
+          <legend class="champ__libelle">Chambres</legend>
+          <div class="puces puces--serrees">
+            <label class="puce"><input type="radio" name="mi-chambres" value="1"><span>1</span></label>
+            <label class="puce"><input type="radio" name="mi-chambres" value="2"><span>2</span></label>
+            <label class="puce"><input type="radio" name="mi-chambres" value="3"><span>3</span></label>
+            <label class="puce"><input type="radio" name="mi-chambres" value="4"><span>4</span></label>
+            <label class="puce"><input type="radio" name="mi-chambres" value="5 ou plus"><span>5+</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="champ" data-champ>
+          <legend class="champ__libelle">Salles de bain</legend>
+          <div class="puces puces--serrees">
+            <label class="puce"><input type="radio" name="mi-sdb" value="1"><span>1</span></label>
+            <label class="puce"><input type="radio" name="mi-sdb" value="2"><span>2</span></label>
+            <label class="puce"><input type="radio" name="mi-sdb" value="3 ou plus"><span>3+</span></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <fieldset class="champ" data-champ>
+        <legend class="champ__libelle">Ce qui est indispensable</legend>
+        <div class="puces">
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Jardin ou cour"><span>Jardin ou cour</span></label>
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Parking"><span>Parking</span></label>
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Citerne"><span>Citerne</span></label>
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Solaire / inverter"><span>Solaire / inverter</span></label>
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Sécurité / gardien"><span>Sécurité / gardien</span></label>
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Meublée"><span>Meublée</span></label>
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Proche des écoles"><span>Proche des écoles</span></label>
+          <label class="puce puce--case"><input type="checkbox" name="mi-essentiels" value="Belle vue"><span>Belle vue</span></label>
+        </div>
+      </fieldset>
+
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="mi-quand">Quand souhaitez-vous emménager ?</label>
+        <select id="mi-quand">
+          <option>Dès que possible</option>
+          <option>Dans 1 à 3 mois</option>
+          <option>Dans 3 à 6 mois</option>
+          <option>Plus tard, je me renseigne</option>
+        </select>
+      </div>
+
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="mi-recit">Racontez-nous la maison de vos rêves <span class="champ__aide">facultatif</span></label>
+        <textarea id="mi-recit" rows="4" placeholder="Une galerie pour les soirées, une cour pour les enfants, à quinze minutes de l’école…"></textarea>
+      </div>
+
+      <div class="formulaire__separateur" aria-hidden="true"></div>
+
+      <div class="formulaire__ligne">
+        <div class="champ" data-champ>
+          <label class="champ__libelle" for="mi-nom">Votre nom</label>
+          <input id="mi-nom" type="text" autocomplete="name" required aria-describedby="mi-nom-erreur">
+          <p class="champ__erreur" id="mi-nom-erreur"></p>
+        </div>
+        <div class="champ" data-champ>
+          <label class="champ__libelle" for="mi-tel">Téléphone ou WhatsApp</label>
+          <input id="mi-tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+509 …" required aria-describedby="mi-tel-erreur">
+          <p class="champ__erreur" id="mi-tel-erreur"></p>
+        </div>
+      </div>
+
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="mi-email">E-mail <span class="champ__aide">facultatif</span></label>
+        <input id="mi-email" type="email" autocomplete="email" aria-describedby="mi-email-erreur">
+        <p class="champ__erreur" id="mi-email-erreur"></p>
+      </div>
+
+      <fieldset class="champ" data-champ>
+        <legend class="champ__libelle">Où vivez-vous aujourd’hui ?</legend>
+        <div class="puces">
+          <label class="puce"><input type="radio" name="mi-residence" value="En Haïti" checked><span>En Haïti</span></label>
+          <label class="puce"><input type="radio" name="mi-residence" value="À l’étranger"><span>À l’étranger</span></label>
+        </div>
+      </fieldset>
+
+      <div class="champ" id="mi-ville-champ" data-champ hidden>
+        <label class="champ__libelle" for="mi-ville">Ville et pays <span class="champ__aide">facultatif</span></label>
+        <input id="mi-ville" type="text" autocomplete="address-level2" placeholder="Montréal, Canada">
+      </div>
+
+      <div class="formulaire__envoi">
+        <p class="formulaire__consigne">Envoyer ma demande par :</p>
+        <div class="formulaire__boutons">
+          <button class="bouton bouton--terre" type="submit" value="whatsapp">
+            <svg class="icone" aria-hidden="true"><use href="#i-message"/></svg>
+            WhatsApp
+          </button>
+          <button class="bouton bouton--contour" type="submit" value="email">
+            <svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg>
+            E-mail
+          </button>
+        </div>
+      </div>
+      <p class="formulaire__etat" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     10. TÉMOIGNAGES
+     ====================================================================== -->
+<section class="section temoignages" id="temoignages" aria-labelledby="temoignages-titre">
+  <div class="conteneur">
+    <div class="section__tete">
+      <div>
+        <p class="surtitre">Témoignages</p>
+        <h2 class="titre" id="temoignages-titre" data-mots>Ils sont rentrés <em>chez eux.</em></h2>
+      </div>
+      <p class="section__intro">Ce sont nos clients qui en parlent le mieux.</p>
+    </div>
+    <ul class="temoignages__grille" id="grille-temoignages"></ul>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     11. FAQ
+     ====================================================================== -->
+<section class="section faq" id="faq" aria-labelledby="faq-titre">
+  <div class="conteneur faq__grille">
+    <div class="faq__intro">
+      <p class="surtitre">Questions fréquentes</p>
+      <h2 class="titre" id="faq-titre" data-mots>Vous vous <em>demandez peut-être…</em></h2>
+      <p class="section__intro">Une autre question ? Écrivez-nous, nous répondons en personne, pas un robot.</p>
+      <a class="bouton bouton--contour" data-whatsapp-lien href="#" target="_blank" rel="noopener">
+        <svg class="icone" aria-hidden="true"><use href="#i-message"/></svg>
+        Poser une question
+      </a>
+    </div>
+    <div class="faq__liste" id="liste-faq"></div>
+  </div>
+</section>
+
+
+<!-- ======================================================================
+     12. APPEL FINAL
+     ====================================================================== -->
+<section class="final" id="contact" aria-labelledby="final-titre">
+  <div class="conteneur">
+    <div class="final__carte">
+      <h2 class="final__titre" id="final-titre" data-mots>Votre future maison vous attend.<br> <em>Venez la voir.</em></h2>
+      <p class="final__texte">La visite guidée est gratuite, sur place ou en vidéo, et sans engagement.</p>
+      <div class="final__actions">
+        <button class="bouton bouton--terre" type="button" data-visite>Réserver une visite</button>
+        <a class="bouton bouton--verre" href="#maison-ideale">Décrire ma maison idéale</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ======================================================================
+     PIED DE PAGE
+     ====================================================================== -->
+<footer class="pied">
+  <div class="conteneur">
+    <div class="pied__grille">
+      <div class="pied__marque">
+        <a class="logo" href="#accueil" aria-label="Homecoming, retour en haut de la page">
+          <svg class="logo__marque icone" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="logo__nom">Homecoming</span>
+        </a>
+        <p>Maisons à vendre et à louer en Haïti, à un prix juste. Bienvenue chez vous.</p>
+        <ul class="pied__reseaux" id="pied-reseaux"></ul>
+      </div>
+
+      <div class="pied__colonne">
+        <h2 class="pied__titre">Nous joindre</h2>
+        <address class="pied__adresse">
+          <p data-adresse></p>
+          <p data-telephones-liste></p>
+          <p><a data-email href="#"></a></p>
+          <p><a data-whatsapp-lien href="#" target="_blank" rel="noopener">Écrire sur WhatsApp</a></p>
+          <p class="pied__horaires" data-horaires></p>
+        </address>
+      </div>
+
+      <div class="pied__colonne">
+        <h2 class="pied__titre">Les biens</h2>
+        <ul>
+          <li><a href="#biens" data-raccourci data-transaction="vente">À vendre</a></li>
+          <li><a href="#biens" data-raccourci data-transaction="location">À louer</a></li>
+          <li><a href="#biens" data-raccourci data-type="Appartement">Appartements</a></li>
+          <li><a href="#biens" data-raccourci data-type="Villa">Villas</a></li>
+        </ul>
+      </div>
+
+      <div class="pied__colonne">
+        <h2 class="pied__titre">L’agence</h2>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#parcours">Parcours</a></li>
+          <li><a href="#maison-ideale">Maison idéale</a></li>
+          <li><a href="#temoignages">Témoignages</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="pied__mot" aria-hidden="true">Homecoming</p>
+
+    <div class="pied__bas">
+      <p>© <span data-annee>2026</span> Homecoming. Tous droits réservés.</p>
+      <p>Prix et disponibilités donnés à titre indicatif, confirmés lors de la visite.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Bouton flottant (mobile) -->
+<button class="flottant bouton bouton--terre" id="flottant" type="button" data-visite tabindex="-1" aria-hidden="true">
+  <svg class="icone" aria-hidden="true"><use href="#i-cle"/></svg>
+  Réserver une visite
+</button>
+
+
+<!-- ======================================================================
+     FICHE D’UN BIEN
+     ====================================================================== -->
+<dialog class="fiche" id="fiche" aria-labelledby="fiche-nom">
+  <div class="fiche__contenu">
+    <button class="fermer" type="button" data-fermer aria-label="Fermer la fiche">
+      <svg class="icone" aria-hidden="true"><use href="#i-fermer"/></svg>
+    </button>
+
+    <div class="carrousel" id="carrousel" role="group" aria-roledescription="carrousel" aria-label="Photos de la maison">
+      <div class="carrousel__piste" id="carrousel-piste" tabindex="0"></div>
+      <button class="carrousel__bouton carrousel__bouton--prec" type="button" data-carrousel="-1" aria-label="Photo précédente">
+        <svg class="icone" aria-hidden="true"><use href="#i-precedent"/></svg>
+      </button>
+      <button class="carrousel__bouton carrousel__bouton--suiv" type="button" data-carrousel="1" aria-label="Photo suivante">
+        <svg class="icone" aria-hidden="true"><use href="#i-suivant"/></svg>
+      </button>
+      <p class="carrousel__compte" id="carrousel-compte" aria-live="polite"></p>
+    </div>
+
+    <div class="fiche__infos">
+      <p class="surtitre" id="fiche-surtitre"></p>
+      <h2 class="fiche__nom" id="fiche-nom"></h2>
+      <p class="fiche__prix" id="fiche-prix"></p>
+      <ul class="faits faits--grands" id="fiche-faits"></ul>
+      <p class="fiche__texte" id="fiche-texte"></p>
+      <h3 class="fiche__sous-titre">Les atouts</h3>
+      <ul class="atouts" id="fiche-atouts"></ul>
+      <div class="fiche__actions">
+        <button class="bouton bouton--terre" type="button" id="fiche-visite">Réserver une visite de cette maison</button>
+        <p class="fiche__note">Gratuit, sur place ou en vidéo.</p>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+
+<!-- ======================================================================
+     RÉSERVER UNE VISITE (panneau latéral)
+     ====================================================================== -->
+<dialog class="panneau" id="visite" aria-labelledby="visite-titre">
+  <form class="formulaire panneau__contenu" id="form-visite" novalidate>
+    <div class="panneau__tete">
+      <div>
+        <p class="surtitre">Visite guidée gratuite</p>
+        <h2 class="panneau__titre" id="visite-titre">Réserver une visite</h2>
+      </div>
+      <button class="fermer" type="button" data-fermer aria-label="Fermer">
+        <svg class="icone" aria-hidden="true"><use href="#i-fermer"/></svg>
+      </button>
+    </div>
+
+    <div class="champ" data-champ>
+      <label class="champ__libelle" for="visite-bien">La maison</label>
+      <select id="visite-bien"></select>
+    </div>
+    <div class="apercu" id="visite-apercu" hidden></div>
+
+    <fieldset class="champ" data-champ>
+      <legend class="champ__libelle">Type de visite</legend>
+      <div class="puces">
+        <label class="puce"><input type="radio" name="visite-mode" value="sur place" checked><span>Sur place</span></label>
+        <label class="puce"><input type="radio" name="visite-mode" value="en vidéo sur WhatsApp"><span>En vidéo (WhatsApp)</span></label>
+      </div>
+    </fieldset>
+
+    <div class="formulaire__ligne">
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="visite-date">Date souhaitée</label>
+        <input id="visite-date" type="date" required aria-describedby="visite-date-erreur">
+        <p class="champ__erreur" id="visite-date-erreur"></p>
+      </div>
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="visite-personnes">Nombre de personnes</label>
+        <select id="visite-personnes">
+          <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 ou plus</option>
+        </select>
+      </div>
+    </div>
+
+    <fieldset class="champ" data-champ>
+      <legend class="champ__libelle">Moment de la journée</legend>
+      <div class="puces">
+        <label class="puce"><input type="radio" name="visite-creneau" value="le matin (8 h – 12 h)" checked><span>Matin</span></label>
+        <label class="puce"><input type="radio" name="visite-creneau" value="l’après-midi (12 h – 16 h)"><span>Après-midi</span></label>
+        <label class="puce"><input type="radio" name="visite-creneau" value="en fin de journée (16 h – 18 h)"><span>Fin de journée</span></label>
+      </div>
+    </fieldset>
+
+    <div class="formulaire__separateur" aria-hidden="true"></div>
+
+    <div class="champ" data-champ>
+      <label class="champ__libelle" for="visite-nom">Votre nom</label>
+      <input id="visite-nom" type="text" autocomplete="name" required aria-describedby="visite-nom-erreur">
+      <p class="champ__erreur" id="visite-nom-erreur"></p>
+    </div>
+    <div class="formulaire__ligne">
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="visite-tel">Téléphone ou WhatsApp</label>
+        <input id="visite-tel" type="tel" autocomplete="tel" inputmode="tel" placeholder="+509 …" required aria-describedby="visite-tel-erreur">
+        <p class="champ__erreur" id="visite-tel-erreur"></p>
+      </div>
+      <div class="champ" data-champ>
+        <label class="champ__libelle" for="visite-email">E-mail <span class="champ__aide">facultatif</span></label>
+        <input id="visite-email" type="email" autocomplete="email" aria-describedby="visite-email-erreur">
+        <p class="champ__erreur" id="visite-email-erreur"></p>
+      </div>
+    </div>
+    <div class="champ" data-champ>
+      <label class="champ__libelle" for="visite-note">Une précision ? <span class="champ__aide">facultatif</span></label>
+      <textarea id="visite-note" rows="3" placeholder="Je viens avec mes parents, j’aimerais voir aussi l’école la plus proche…"></textarea>
+    </div>
+
+    <div class="formulaire__envoi">
+      <p class="formulaire__consigne">Envoyer ma demande par :</p>
+      <div class="formulaire__boutons">
+        <button class="bouton bouton--terre" type="submit" value="whatsapp">
+          <svg class="icone" aria-hidden="true"><use href="#i-message"/></svg>
+          WhatsApp
+        </button>
+        <button class="bouton bouton--contour" type="submit" value="email">
+          <svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg>
+          E-mail
+        </button>
+      </div>
+      <p class="formulaire__note">Nous confirmons le rendez-vous par téléphone sous 24 h.</p>
+    </div>
+    <p class="formulaire__etat" role="status" aria-live="polite"></p>
+  </form>
+</dialog>
+
+<script src="ressources/js/main.js"></script>
+</body>
+</html>
